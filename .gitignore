@@ -1,0 +1,11 @@
+# 本地测试数据和运行记录
+data.json
+data.tmp
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统和编辑器文件
+.DS_Store
+.vscode/
